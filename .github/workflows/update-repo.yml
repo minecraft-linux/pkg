@@ -82,6 +82,13 @@ on:
               "channel": "release"
             },
             {
+              "artifact": "resolute",
+              "distro": "resolute",
+              "component": "main",
+              "type": "apt",
+              "channel": "release"
+            },
+            {
               "artifact": "bullseye",
               "distro": "bullseye",
               "component": "main",
@@ -157,6 +164,12 @@ on:
               "channel": "release"
             },
             {
+              "artifact": "fedora-45",
+              "path": "fedora-45",
+              "type": "rpm",
+              "channel": "release"
+            },
+            {
               "artifact": "bionic-nightly",
               "distro": "bionic-nightly",
               "component": "main",
@@ -215,6 +228,13 @@ on:
             {
               "artifact": "plucky-nightly",
               "distro": "plucky-nightly",
+              "component": "main",
+              "type": "apt",
+              "channel": "nightly"
+            },
+            {
+              "artifact": "resolute-nightly",
+              "distro": "resolute-nightly",
               "component": "main",
               "type": "apt",
               "channel": "nightly"
@@ -298,6 +318,12 @@ on:
             {
               "artifact": "fedora-44-nightly",
               "path": "fedora-44-nightly",
+              "type": "rpm",
+              "channel": "nightly"
+            },
+            {
+              "artifact": "fedora-45-nightly",
+              "path": "fedora-45-nightly",
               "type": "rpm",
               "channel": "nightly"
             }
