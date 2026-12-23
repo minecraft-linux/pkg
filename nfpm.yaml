@@ -1,0 +1,16 @@
+name: "mcpelauncher-gdk"
+arch: "amd64"
+platform: "linux"
+version: "0.0.2"
+section: "games"
+priority: "optional"
+maintainer: "Christopher Homberger <christopher.homberger@web.de>"
+description: "Optional GDK runtime extension for mcpelauncher"
+depends:
+  - python3
+  - mcpelauncher-ui-manifest
+contents:
+  - src: ./staging/usr/share/mcpelauncher
+    dst: /usr/share/mcpelauncher
+  - src: ./staging/opt/mcpelauncher-gdk
+    dst: /opt/mcpelauncher-gdk
