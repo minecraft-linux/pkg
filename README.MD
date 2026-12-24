@@ -259,7 +259,7 @@ EOL
 sudo tee /etc/yum.repos.d/minecraft-linux-pkg.repo << 'EOL'
 [minecraft-linux-pkg]
 name=minecraft-linux-pkg
-baseurl=https://minecraft-linux.github.io/pkg/fedora-44
+baseurl=https://minecraft-linux.github.io/pkg/fedora-45
 enabled=1
 countme=1
 repo_gpgcheck=0
