@@ -50,6 +50,11 @@ echo "deb [arch=amd64,arm64] https://minecraft-linux.github.io/pkg/deb oracular 
 echo "deb [arch=amd64,arm64] https://minecraft-linux.github.io/pkg/deb plucky main" | sudo tee /etc/apt/sources.list.d/minecraft-linux-pkg.list
 ```
 
+### resolute (x86_64 / arm64)
+```
+echo "deb [arch=amd64,arm64] https://minecraft-linux.github.io/pkg/deb resolute main" | sudo tee /etc/apt/sources.list.d/minecraft-linux-pkg.list
+```
+
 ### bullseye (x86_64 / arm64 / armhf)
 Removed in 1.8.0
 ```
@@ -59,6 +64,11 @@ echo "deb [arch=amd64,arm64,armhf] https://minecraft-linux.github.io/pkg/deb bul
 ### bookworm (x86_64 / arm64 / armhf)
 ```
 echo "deb [arch=amd64,arm64,armhf] https://minecraft-linux.github.io/pkg/deb bookworm main" | sudo tee /etc/apt/sources.list.d/minecraft-linux-pkg.list
+```
+
+### trixie (x86_64 / arm64 / armhf)
+```
+echo "deb [arch=amd64,arm64,armhf] https://minecraft-linux.github.io/pkg/deb trixie main" | sudo tee /etc/apt/sources.list.d/minecraft-linux-pkg.list
 ```
 
 ## Nightly
@@ -229,6 +239,22 @@ EOL
 ```
 
 ### 44 (x86_64 / arm64)
+```
+sudo tee /etc/yum.repos.d/minecraft-linux-pkg.repo << 'EOL'
+[minecraft-linux-pkg]
+name=minecraft-linux-pkg
+baseurl=https://minecraft-linux.github.io/pkg/fedora-44
+enabled=1
+countme=1
+repo_gpgcheck=0
+type=rpm
+gpgcheck=1
+skip_if_unavailable=False
+gpgkey=https://minecraft-linux.github.io/pkg/deb/pubkey.gpg
+EOL
+```
+
+### 45 (x86_64 / arm64)
 ```
 sudo tee /etc/yum.repos.d/minecraft-linux-pkg.repo << 'EOL'
 [minecraft-linux-pkg]
